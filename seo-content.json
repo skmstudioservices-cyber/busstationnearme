@@ -1,0 +1,69 @@
+{
+  "origin": "https://busstationnearme.pages.dev",
+  "siteName": "Bus Stations Near Me",
+  "slug": "bus-terminal-and-intercity-travel-guide",
+  "categoryLabel": "bus station",
+  "kicker": "Bus terminal and intercity travel",
+  "title": "Bus Stations Near You: Boarding Points, Tickets, Facilities and Travel Checklist",
+  "description": "Prepare for an intercity bus journey with checks for terminal entrances, operator tickets, boarding points, luggage rules and passenger facilities.",
+  "intro": "A bus station directory helps identify a terminal or depot, but private operators may use separate boarding points nearby. Check the exact ticket location, operator instructions and departure updates before travelling to avoid waiting at the wrong gate.",
+  "guideCardTitle": "Bus station guide: tickets, boarding points and facilities",
+  "guideCardDescription": "Confirm the exact boarding point and prepare for an intercity bus departure.",
+  "sections": [
+    {
+      "heading": "Match the ticket to the correct boarding point",
+      "body": "A ticket may show the bus station, a platform, a nearby landmark or a private operator pickup point. Read the full boarding address and operator contact details. If the terminal has multiple gates or platforms, confirm where the service departs and how early passengers should arrive.",
+      "points": [
+        "Check the full boarding address, gate or landmark on the ticket.",
+        "Confirm the operator's contact number and departure time.",
+        "Ask about reporting time and platform information.",
+        "Do not assume all private buses depart from the main terminal."
+      ]
+    },
+    {
+      "heading": "Check luggage, passenger and refund conditions",
+      "body": "Luggage allowances, parcel restrictions, seat selection, child fares and cancellation rules vary by operator. Review the ticket terms before departure and keep the digital or printed ticket accessible. If a schedule changes, use the operator's official contact or booking platform rather than an unverified intermediary.",
+      "points": [
+        "Check baggage size, quantity and extra-luggage charges.",
+        "Confirm passenger name, seat and boarding point.",
+        "Review cancellation and rescheduling terms.",
+        "Keep the ticket, payment receipt and operator reference."
+      ]
+    },
+    {
+      "heading": "Plan terminal facilities and arrival",
+      "body": "Large bus terminals may offer waiting halls, toilets, drinking water, ticket counters, food stalls and parking, but the facilities differ. Confirm the entrance and available accessibility arrangements if travelling with an older passenger or someone who needs assistance. Allow extra time for security, queues and traffic around the terminal.",
+      "points": [
+        "Locate the correct terminal entrance and parking area.",
+        "Check toilets, waiting space and food facilities if needed.",
+        "Ask the operator about wheelchair or mobility assistance.",
+        "Arrange a safe pickup at the destination terminal."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do all buses leave from the main bus station?",
+      "a": "No. Some private or intercity operators use separate boarding points near a terminal. Follow the exact address on your ticket and confirm with the operator."
+    },
+    {
+      "q": "How early should I reach a bus terminal?",
+      "a": "Follow the operator's reporting time and allow for traffic, terminal size and baggage checks. Boarding instructions can vary by service."
+    },
+    {
+      "q": "Can I change a bus ticket at the station counter?",
+      "a": "It depends on the operator and ticket terms. Check the issuing platform's cancellation or rescheduling policy before travelling."
+    },
+    {
+      "q": "What facilities are available at a bus station?",
+      "a": "Facilities vary by terminal. Confirm waiting areas, toilets, food, parking and accessibility with the terminal or transport operator."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Ministry of Road Transport and Highways",
+      "url": "https://morth.nic.in/",
+      "note": "Official transport policy and road safety information."
+    }
+  ]
+}
