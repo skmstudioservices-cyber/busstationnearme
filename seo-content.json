@@ -65,5 +65,66 @@
       "url": "https://morth.nic.in/",
       "note": "Official transport policy and road safety information."
     }
+  ],
+  "dateModified": "2026-12-01",
+  "relatedGuides": [
+    {
+      "slug": "bus-terminal-ticket-boarding-and-facilities-checklist",
+      "kicker": "Practical planning guide",
+      "categoryLabel": "bus station",
+      "title": "Bus Terminal Checklist: Tickets, Boarding Points and Passenger Facilities",
+      "description": "Plan a bus terminal visit by checking the correct terminal, operator boarding point, ticket details, facilities and onward transport.",
+      "intro": "A bus terminal directory listing helps with orientation, but different operators may use separate bays, gates or pickup locations. Confirm the boarding point on your ticket or with the operator, and recheck time-sensitive details before leaving.",
+      "sections": [
+        {
+          "heading": "Confirm the exact terminal and boarding bay",
+          "body": "A city may have multiple bus terminals or private pickup points with similar names. Match the terminal address and operator details with the ticket. The boarding bay can change, so check the operator's message, ticket instructions and terminal displays when you arrive.",
+          "points": [
+            "Match the terminal name and address with your ticket.",
+            "Check whether the operator boards from a separate private pickup point.",
+            "Reconfirm the bay or gate using current displays or staff."
+          ]
+        },
+        {
+          "heading": "Keep ticket and passenger details ready",
+          "body": "Check the travel date, departure time, route, seat and passenger name before the trip. Follow the operator's baggage and reporting instructions. For a change or cancellation, use the booking platform or operator channel shown on the ticket rather than an unverified intermediary.",
+          "points": [
+            "Keep a digital or printed ticket and booking reference accessible.",
+            "Review baggage and reporting requirements before travel.",
+            "Use official operator or booking support for changes."
+          ]
+        },
+        {
+          "heading": "Plan waiting, accessibility and onward connections",
+          "body": "Terminal facilities can vary and may not operate all day. Confirm the location of toilets, waiting areas, food counters, lifts and help desks if you need them. Choose a clear pickup point for onward travel and keep valuables secure in a busy passenger area.",
+          "points": [
+            "Locate the official help desk and essential facilities on arrival.",
+            "Ask staff about step-free routes or passenger assistance.",
+            "Agree an exact pickup gate or landmark for onward transport."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can a bus terminal map confirm my boarding bay?",
+          "a": "No. Boarding bays can change by operator and departure. Check your ticket, operator updates and terminal displays."
+        },
+        {
+          "q": "Do all bus operators use the main bus station?",
+          "a": "Not always. Some private operators use separate pickup points. Confirm the exact location on your ticket or with the operator."
+        },
+        {
+          "q": "What should I do if my bus terminal changes?",
+          "a": "Verify the update through the operator's official message or support channel before travelling to the new location."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Ministry of Road Transport and Highways",
+          "url": "https://morth.nic.in/",
+          "note": "Official transport policy and road safety information."
+        }
+      ]
+    }
   ]
 }
